@@ -35,7 +35,7 @@ Requires JDK 21+ and Maven.
 
 ```bash
 git clone <your-repo-url>
-cd ctas
+cd CTAS-CampusTutoringAppointmentSystem
 mvn javafx:run
 ```
 
