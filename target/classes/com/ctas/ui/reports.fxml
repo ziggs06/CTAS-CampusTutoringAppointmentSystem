@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="16" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ctas.ui.ReportsController">
+    <padding><Insets top="20" right="24" bottom="20" left="24"/></padding>
+
+    <Label text="Appointment overview" styleClass="form-title"/>
+
+    <HBox spacing="14">
+        <VBox styleClass="card" HBox.hgrow="ALWAYS"><Label text="Total" styleClass="card-title"/><Label fx:id="totalLabel" styleClass="card-value"/></VBox>
+        <VBox styleClass="card" HBox.hgrow="ALWAYS"><Label text="Booked" styleClass="card-title"/><Label fx:id="bookedLabel" styleClass="card-value"/></VBox>
+        <VBox styleClass="card" HBox.hgrow="ALWAYS"><Label text="Completed" styleClass="card-title"/><Label fx:id="completedLabel" styleClass="card-value"/></VBox>
+        <VBox styleClass="card" HBox.hgrow="ALWAYS"><Label text="Cancelled" styleClass="card-title"/><Label fx:id="cancelledLabel" styleClass="card-value"/></VBox>
+        <VBox styleClass="card" HBox.hgrow="ALWAYS"><Label text="Missed" styleClass="card-title"/><Label fx:id="missedLabel" styleClass="card-value"/></VBox>
+        <VBox styleClass="card" HBox.hgrow="ALWAYS"><Label text="Completion rate" styleClass="card-title"/><Label fx:id="percentLabel" styleClass="card-value"/></VBox>
+    </HBox>
+
+    <PieChart fx:id="chart" title="Appointments by status" legendVisible="true" labelsVisible="false" VBox.vgrow="ALWAYS"/>
+</VBox>

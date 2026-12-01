@@ -1,0 +1,38 @@
+.root {
+    -fx-font-size: 13px;
+}
+
+.form-title {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+}
+
+.hint {
+    -fx-text-fill: #6e7781;
+    -fx-font-size: 12px;
+}
+
+.button.primary {
+    -fx-background-color: #0969da;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.button.primary:hover { -fx-background-color: #0757b6; }
+
+/* status colours in the appointments table */
+.table-cell.status-booked    { -fx-text-fill: #0969da; -fx-font-weight: bold; }
+.table-cell.status-completed { -fx-text-fill: #1a7f37; -fx-font-weight: bold; }
+.table-cell.status-cancelled { -fx-text-fill: #6e7781; -fx-font-weight: bold; }
+.table-cell.status-missed    { -fx-text-fill: #cf222e; -fx-font-weight: bold; }
+
+/* report cards */
+.card {
+    -fx-background-color: -fx-control-inner-background;
+    -fx-border-color: #d0d7de;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14 18;
+    -fx-spacing: 4;
+}
+.card-title { -fx-text-fill: #57606a; }
+.card-value { -fx-font-size: 28px; -fx-font-weight: bold; }

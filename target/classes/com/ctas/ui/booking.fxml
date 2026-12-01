@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="14" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ctas.ui.BookingController">
+    <padding><Insets top="20" right="24" bottom="20" left="24"/></padding>
+
+    <Label text="Book an appointment" styleClass="form-title"/>
+
+    <GridPane hgap="12" vgap="12" maxWidth="560">
+        <columnConstraints>
+            <ColumnConstraints minWidth="100"/>
+            <ColumnConstraints hgrow="ALWAYS"/>
+        </columnConstraints>
+
+        <Label text="Student" GridPane.rowIndex="0"/>
+        <ComboBox fx:id="studentBox" maxWidth="Infinity" promptText="Choose a student"
+                  GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Tutor" GridPane.rowIndex="1" GridPane.valignment="TOP">
+            <padding><Insets top="5"/></padding>
+        </Label>
+        <VBox spacing="4" GridPane.rowIndex="1" GridPane.columnIndex="1">
+            <ComboBox fx:id="tutorBox" maxWidth="Infinity" promptText="Choose a tutor"/>
+            <Label fx:id="tutorInfo" styleClass="hint"/>
+        </VBox>
+
+        <Label text="Subject" GridPane.rowIndex="2"/>
+        <TextField fx:id="subjectField" promptText="e.g. Calculus II"
+                   GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="Date" GridPane.rowIndex="3"/>
+        <DatePicker fx:id="datePicker" maxWidth="Infinity" promptText="Pick a date"
+                    GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Time slot" GridPane.rowIndex="4"/>
+        <ComboBox fx:id="slotBox" maxWidth="Infinity" promptText="Choose a time slot"
+                  GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+    </GridPane>
+
+    <HBox spacing="10">
+        <Button text="Book Appointment" defaultButton="true" onAction="#onBook" styleClass="primary"/>
+        <Button text="Clear" onAction="#onClear"/>
+    </HBox>
+
+    <VBox spacing="3">
+        <Label text="Booking rules" styleClass="hint"/>
+        <Label text="• A student can have at most 2 booked appointments." styleClass="hint"/>
+        <Label text="• A tutor can't be booked twice in the same slot, or beyond their daily maximum." styleClass="hint"/>
+        <Label text="• A student can't be in two sessions at the same time." styleClass="hint"/>
+    </VBox>
+</VBox>

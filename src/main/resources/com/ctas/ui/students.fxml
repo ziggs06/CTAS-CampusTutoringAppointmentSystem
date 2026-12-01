@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox spacing="20" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ctas.ui.StudentsController">
+    <padding><Insets top="20" right="24" bottom="20" left="24"/></padding>
+
+    <VBox spacing="10" minWidth="260" prefWidth="260">
+        <Label text="Register student" styleClass="form-title"/>
+        <Label text="Student number (100000–999999)"/>
+        <TextField fx:id="numberField"/>
+        <Label text="Name"/>
+        <TextField fx:id="nameField"/>
+        <Label text="Programme"/>
+        <TextField fx:id="programmeField"/>
+        <Label text="Year of study"/>
+        <ComboBox fx:id="yearBox" maxWidth="Infinity" promptText="1 – 4"/>
+        <Button text="Register Student" defaultButton="true" onAction="#onRegister" styleClass="primary"/>
+    </VBox>
+
+    <TableView fx:id="table" HBox.hgrow="ALWAYS">
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+        <placeholder><Label text="No students registered yet."/></placeholder>
+        <columns>
+            <TableColumn fx:id="numberCol" text="Student no." minWidth="90"/>
+            <TableColumn fx:id="nameCol" text="Name" minWidth="150"/>
+            <TableColumn fx:id="programmeCol" text="Programme" minWidth="150"/>
+            <TableColumn fx:id="yearCol" text="Year" minWidth="50" maxWidth="80"/>
+        </columns>
+    </TableView>
+</HBox>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<HBox spacing="20" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ctas.ui.TutorsController">
+    <padding><Insets top="20" right="24" bottom="20" left="24"/></padding>
+
+    <VBox spacing="10" minWidth="260" prefWidth="260">
+        <Label text="Register tutor" styleClass="form-title"/>
+        <Label text="Tutor ID (1–999999)"/>
+        <TextField fx:id="idField"/>
+        <Label text="Name"/>
+        <TextField fx:id="nameField"/>
+        <Label text="Subject area"/>
+        <TextField fx:id="subjectField"/>
+        <Label text="Max appointments per day"/>
+        <ComboBox fx:id="maxBox" maxWidth="Infinity" promptText="1 – 5"/>
+        <Button text="Register Tutor" defaultButton="true" onAction="#onRegister" styleClass="primary"/>
+    </VBox>
+
+    <TableView fx:id="table" HBox.hgrow="ALWAYS">
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+        <placeholder><Label text="No tutors registered yet."/></placeholder>
+        <columns>
+            <TableColumn fx:id="idCol" text="ID" minWidth="50" maxWidth="90"/>
+            <TableColumn fx:id="nameCol" text="Name" minWidth="150"/>
+            <TableColumn fx:id="subjectCol" text="Subject area" minWidth="150"/>
+            <TableColumn fx:id="maxCol" text="Max / day" minWidth="70" maxWidth="110"/>
+        </columns>
+    </TableView>
+</HBox>

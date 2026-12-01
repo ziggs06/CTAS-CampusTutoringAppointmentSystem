@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.ctas.ui.MainController">
+    <top>
+        <MenuBar>
+            <Menu text="File">
+                <MenuItem text="Load sample data" onAction="#onLoadSample"/>
+                <SeparatorMenuItem/>
+                <MenuItem text="Exit" onAction="#onExit"/>
+            </Menu>
+            <Menu text="Help">
+                <MenuItem text="About" onAction="#onAbout"/>
+            </Menu>
+        </MenuBar>
+    </top>
+    <center>
+        <TabPane tabClosingPolicy="UNAVAILABLE">
+            <Tab text="Appointments">
+                <fx:include source="appointments.fxml"/>
+            </Tab>
+            <Tab text="Book Appointment">
+                <fx:include source="booking.fxml"/>
+            </Tab>
+            <Tab text="Students">
+                <fx:include source="students.fxml"/>
+            </Tab>
+            <Tab text="Tutors">
+                <fx:include source="tutors.fxml"/>
+            </Tab>
+            <Tab text="Reports">
+                <fx:include source="reports.fxml"/>
+            </Tab>
+        </TabPane>
+    </center>
+</BorderPane>
